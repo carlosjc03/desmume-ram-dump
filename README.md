@@ -34,8 +34,8 @@ Made by  me (**Scontra**) for [Inazuma Life](https://inazumalife.com/en/cheats/)
 1. 🎮 Open DeSmuME and load your game and save.
 2. 🛠️ Go to **Tools → Lua Scripting → New Lua Script Window**.
 3. 📂 Click **Browse**, select `ram_dump.lua` and run it.
-4. 💾 The script creates `dump1.bin` in the DeSmuME folder.
-5. 🔁 Load a **different save**, change `filename` to `dump2.bin` in the script and run it again.
+4. 💾 The script creates a file like `dump_20261127_213015.bin` (date and time of the dump) in the DeSmuME folder.
+5. 🔁 Load a **different save** and run the script again to get the second dump.
 6. 📝 Note the address of the value you're looking for in each save.
 7. 🔍 Load both dumps into **TempAR** (Mode: *Nintendo DS*, format: *AR*) to find the pointer and generate the Action Replay code.
 
