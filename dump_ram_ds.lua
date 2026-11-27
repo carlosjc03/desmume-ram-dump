@@ -1,9 +1,10 @@
 -- desmume-ram-dump
 -- Dumps the Nintendo DS main RAM (4 MB from 0x02000000) to a .bin file.
+-- Each dump is saved with the current date and time, e.g. dump_20261127_213015.bin
 -- Author: Scontra - https://inazumalife.com
 -- License: MIT
 
-local filename = "dump1.bin"  -- change to "dump2.bin" for the second save
+local filename = "dump_" .. os.date("%Y%m%d_%H%M%S") .. ".bin"
 
 local f = io.open(filename, "wb")
 local base, size, chunk = 0x02000000, 0x400000, 0x1000
