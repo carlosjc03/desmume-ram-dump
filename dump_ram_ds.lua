@@ -3,13 +3,10 @@
 -- Author: Scontra - https://inazumalife.com
 -- License: MIT
 
-local base  = 0x02000000
-local size  = 0x400000
-local chunk = 0x1000
+local filename = "dump1.bin"  -- change to "dump2.bin" for the second save
 
-local nombre = "dump_" .. os.date("%Y%m%d_%H%M%S") .. ".bin"
-local f = io.open(nombre, "wb")
-
+local f = io.open(filename, "wb")
+local base, size, chunk = 0x02000000, 0x400000, 0x1000
 for off = 0, size - 1, chunk do
   local t = {}
   for i = 0, chunk - 1 do
@@ -17,6 +14,5 @@ for off = 0, size - 1, chunk do
   end
   f:write(table.concat(t))
 end
-
 f:close()
-print("Dump done: " .. nombre)
+print("Dump done: " .. filename)
