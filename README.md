@@ -39,8 +39,6 @@ Made by  me (**Scontra**) for [Inazuma Life](https://inazumalife.com/en/cheats/)
 6. 📝 Note the address of the value you're looking for in each save.
 7. 🔍 Load both dumps into **TempAR** (Mode: *Nintendo DS*, format: *AR*) to find the pointer and generate the Action Replay code.
 
-> [!TIP]
-> If you don't change `filename`, the second dump will overwrite the first one.
 
 <!-- Optional screenshot: upload it to a docs/ folder and uncomment this line
 ![DeSmuME Lua Script Window](docs/lua-script-window.png)
