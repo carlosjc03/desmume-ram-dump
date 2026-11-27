@@ -6,7 +6,12 @@
 
 local filename = "dump_" .. os.date("%Y%m%d_%H%M%S") .. ".bin"
 
-local f = io.open(filename, "wb")
+local f, err = io.open(filename, "wb")
+if not f then
+  print("Error: could not create " .. filename .. " (" .. tostring(err) .. ")")
+  return
+end
+
 local base, size, chunk = 0x02000000, 0x400000, 0x1000
 for off = 0, size - 1, chunk do
   local t = {}
@@ -17,4 +22,3 @@ for off = 0, size - 1, chunk do
 end
 f:close()
 print("Dump done: " .. filename .. " | Created by Scontra (inazumalife.com)")
-
