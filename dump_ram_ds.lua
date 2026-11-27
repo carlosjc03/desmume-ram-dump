@@ -1,6 +1,7 @@
--- Volcado de la RAM principal de la DS (0x02000000 - 0x023FFFFF, 4 MB)
--- No hace falta tocar nada: cada vez que lo ejecutas crea un archivo nuevo
--- en la carpeta de DeSmuME, con la fecha y hora en el nombre.
+-- desmume-ram-dump
+-- Dumps the Nintendo DS main RAM (4 MB from 0x02000000) to a .bin file.
+-- Author: Scontra - https://inazumalife.com
+-- License: MIT
 
 local base  = 0x02000000
 local size  = 0x400000
