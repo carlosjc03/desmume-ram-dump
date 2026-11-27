@@ -16,4 +16,5 @@ for off = 0, size - 1, chunk do
   f:write(table.concat(t))
 end
 f:close()
-print("Dump done: " .. filename)
+print("Dump done: " .. filename .. " | Created by Scontra (inazumalife.com)")
+
