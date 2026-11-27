@@ -19,4 +19,4 @@ for off = 0, size - 1, chunk do
 end
 
 f:close()
-print("Volcado hecho: " .. nombre)
+print("Dump done: " .. nombre)
