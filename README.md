@@ -9,7 +9,7 @@ Lua script for **DeSmuME** that dumps the Nintendo DS main RAM (4 MB from `0x020
 
 Some games store their data at **dynamic addresses** that change between saves, so a cheat with a fixed address only works on your own save. With two RAM dumps from different saves you can find a **pointer** with TempAR and create **Action Replay cheats that work on any save**.
 
-Made by **Scontra** for [Inazuma Life](https://inazumalife.com/en/cheats/), where you can see the full process we use to create cheats.
+Made by  me (**Scontra**) for [Inazuma Life](https://inazumalife.com/en/cheats/), where you can see the full process we use to create cheats.
 
 ---
 
